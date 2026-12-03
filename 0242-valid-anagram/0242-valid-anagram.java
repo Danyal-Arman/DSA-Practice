@@ -15,12 +15,11 @@ class Solution {
 
             if(!map.containsKey(cht)) return false;
 
-            if(map.get(cht) > 0){
             map.put(cht, map.get(cht) - 1);
             if(map.get(cht) == 0){
                 map.remove(cht);
             }
-            }
+            
 
         } 
         return map.isEmpty();
