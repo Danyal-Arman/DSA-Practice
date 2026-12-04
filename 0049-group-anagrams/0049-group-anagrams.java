@@ -1,28 +1,21 @@
 class Solution {
-    public String sortString(String s) {
-        char[] chr = s.toCharArray();
-        Arrays.sort(chr);
-        return new String(chr);
-    }
-
     public List<List<String>> groupAnagrams(String[] strs) {
+        Map<String, List<String>> map = new HashMap<>();
 
-        HashMap<String, List<String>> map = new HashMap<>();
-        List<List<String>> result = new ArrayList<>();
+        for(int i = 0; i < strs.length; i++){
+        String str = strs[i];
+        char[] chars = str.toCharArray();
+        Arrays.sort(chars);
 
-        for (String str : strs) {
-            String stringKey = sortString(str);
+        String sorted = new String(chars);
 
-            if(!map.containsKey(stringKey)){
-                List<String> words = new ArrayList<>();
-                words.add(str);
-                map.put(stringKey, words);
-            }else{
-                map.get(stringKey).add(str);
-            }
+        if(!map.containsKey(sorted)){
+            map.put(sorted, new ArrayList<>());
+            map.get(sorted).add(str);
+        }else{
+            map.get(sorted).add(str);
         }
-         result.addAll(map.values());
-         return result;
-
-}
+      }
+      return new ArrayList<>(map.values());
+    }
 }
