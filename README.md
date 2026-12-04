@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0303-range-sum-query-immutable](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0523-continuous-subarray-sum) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Danyal-Arman/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
