@@ -1,24 +1,24 @@
 class Solution {
     public int characterReplacement(String s, int k) {
+        Map<Character, Integer> map = new HashMap<>();
         int left = 0;
         int maxLength = 0;
-        int replacement = 0;
-        int maxFrequency = 0;
-        Map<Character, Integer> map = new HashMap<>();
-
-        for(int right =0; right < s.length(); right++){
+        int validWindow = 0;
+        int maxFreq = 0;
+        
+        for(int right = 0; right < s.length(); right++){
             char chr = s.charAt(right);
-            char chl = s.charAt(left);
             map.put(chr, map.getOrDefault(chr, 0) + 1);
+            maxFreq = Math.max(maxFreq, map.get(chr));
+            validWindow = (right - left + 1) - maxFreq;
 
-            maxFrequency = Math.max(maxFrequency, map.get(chr));
-            replacement = (right - left + 1) - maxFrequency;
-
-            if(replacement > k){
+            while(validWindow > k){
+                char chl = s.charAt(left);
                 map.put(chl, map.get(chl) - 1);
                 left++;
+                validWindow = (right - left + 1) - maxFreq;
             }
-            maxLength = Math.max(maxLength, right - left + 1);            
+          maxLength = Math.max(maxLength, right - left + 1);
         }
         return maxLength;
     }
