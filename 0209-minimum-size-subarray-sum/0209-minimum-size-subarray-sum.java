@@ -8,10 +8,11 @@ class Solution {
             sum += nums[right];
 
             while(sum >= target){
-                minLength = Math.min(minLength, right - left + 1);
+            minLength = Math.min(minLength, right - left + 1);
                 sum -= nums[left];
                 left++;
             }
+
         }
         return minLength == Integer.MAX_VALUE ? 0 : minLength;
     }
