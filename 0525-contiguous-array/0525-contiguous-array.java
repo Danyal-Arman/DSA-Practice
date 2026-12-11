@@ -1,22 +1,22 @@
 class Solution {
     public int findMaxLength(int[] nums) {
         Map<Integer, Integer> map = new HashMap<>();
-
         int prefixSum = 0;
         int maxLength = 0;
         map.put(0, -1);
 
-        for(int i=0; i <nums.length; i++){
-            if(nums[i] == 0){
-                prefixSum += -1;
+        for(int right = 0; right < nums.length; right++){
+            if(nums[right] == 0){
+                prefixSum--;
             }else{
-                prefixSum += 1;
+                prefixSum++;
             }
+
             if(map.containsKey(prefixSum)){
-                int length  = i - map.get(prefixSum);
-               maxLength = Math.max(maxLength, length);
+                int length = right - map.get(prefixSum);
+                maxLength = Math.max(maxLength, length);
             }else{
-            map.put(prefixSum, i);
+            map.put(prefixSum, right);
             }
         }
         return maxLength;
