@@ -8,8 +8,7 @@ class Solution {
           if(!Character.isLetterOrDigit(s.charAt(left))){
             left++;
             continue;
-          }
-          if(!Character.isLetterOrDigit(s.charAt(right))){
+          } else if(!Character.isLetterOrDigit(s.charAt(right))){
             right--;
             continue;
           }
