@@ -5,12 +5,13 @@ class Solution {
 
         while(left < right){
 
-          if(!Character.isLetterOrDigit(s.charAt(left))){
+          while(left < right && !Character.isLetterOrDigit(s.charAt(left) )){
             left++;
-            continue;
-          } else if(!Character.isLetterOrDigit(s.charAt(right))){
+            // continue;
+          } 
+          while(left < right && !Character.isLetterOrDigit(s.charAt(right))){
             right--;
-            continue;
+            // continue;
           }
           if(Character.toLowerCase(s.charAt(left)) == Character.toLowerCase(s.charAt(right))){
             right--;
