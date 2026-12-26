@@ -16,21 +16,21 @@ class Solution {
         ListNode result = dummy;
 
         while(first != null && second != null){
-            if(first.val < second.val){
-              result.next = first;
-              first = first.next;
-              result = result.next;
+            if(first.val <= second.val){
+                result.next = first;
+                result = result.next;
+                first = first.next; 
             }else{
                 result.next = second;
-                second = second.next;
                 result = result.next;
+                second = second.next;
             }
         }
-        if(first != null){
-             result.next = first;
-        }else{
-             result.next = second;
-        }
+            if(first != null){
+                result.next = first;
+            } else{
+                result.next = second;
+            }
         return dummy.next;
     }
 }
